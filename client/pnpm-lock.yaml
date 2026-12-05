@@ -15,15 +15,15 @@ importers:
         specifier: ^8.0.0
         version: 8.0.0(@ahoo-wang/fetcher@8.0.0)
       '@ahoo-wang/wow-client':
-        specifier: ~10.0.0-beta.22
-        version: 10.0.0-beta.22(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0)
+        specifier: ~10.0.0-beta.25
+        version: 10.0.0-beta.25(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0)
     devDependencies:
       '@ahoo-wang/fetcher-decorator':
         specifier: ^8.0.0
         version: 8.0.0(@ahoo-wang/fetcher@8.0.0)
       '@ahoo-wang/wow-generator':
-        specifier: 10.0.0-beta.22
-        version: 10.0.0-beta.22(@ahoo-wang/fetcher-decorator@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0)(@ahoo-wang/wow-client@10.0.0-beta.22(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0))
+        specifier: 10.0.0-beta.25
+        version: 10.0.0-beta.25(@ahoo-wang/fetcher-decorator@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0)(@ahoo-wang/wow-client@10.0.0-beta.25(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0))
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.15.0)
@@ -88,22 +88,22 @@ packages:
     resolution: {integrity: sha512-ZLm/k+6unleZ2wX2rkHAxuiW1Oj2qEEPSf9nLNPS3+wqAdy/oLSHTci8dKhYBrlx97Jt9qVLSX44XsQeT0pXPw==}
     engines: {node: '>=18.20.8'}
 
-  '@ahoo-wang/wow-client@10.0.0-beta.22':
-    resolution: {integrity: sha512-tk6R7BQNvfNsNg//oLqBpl2GT6ZSXC3xPF/xF4qj7feeGOX61ZfTSsSu3yw9AHJ+fisvNunasHdj84R7s5aKSA==}
+  '@ahoo-wang/wow-client@10.0.0-beta.25':
+    resolution: {integrity: sha512-axGCSCMYA4IEwGE0+NBD+eOnvAsMwyxI6O9YCr5Fc5cMsyDoS8uYFEOc6JKM/+oMopYaV0SY07WbRXByAzq9pg==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@ahoo-wang/fetcher': ^5.1.5 || ^6.0.0 || ^8.0.0-rc.1
       '@ahoo-wang/fetcher-eventstream': ^5.1.5 || ^6.0.0 || ^8.0.0-rc.1
 
-  '@ahoo-wang/wow-generator@10.0.0-beta.22':
-    resolution: {integrity: sha512-5RMt9//eNEaFhSJEESjlGbhbSNPVSY89dPKSFCr62saw0gEIYi2LGsVqM8X7zVnrCJsYhXoCZZ11+lGxr+ryFQ==}
+  '@ahoo-wang/wow-generator@10.0.0-beta.25':
+    resolution: {integrity: sha512-NzClSypjHTX40iD0+ed79gJ6+Dtcspx2+OgD1ONin95qglXKLcySbIPg5shf4ILFnnTrppx1himAUN862LNSQQ==}
     engines: {node: '>=22.12.0'}
     hasBin: true
     peerDependencies:
       '@ahoo-wang/fetcher': ^5.1.5 || ^6.0.0 || ^8.0.0-rc.1
       '@ahoo-wang/fetcher-decorator': ^5.1.5 || ^6.0.0 || ^8.0.0-rc.1
       '@ahoo-wang/fetcher-eventstream': ^5.1.5 || ^6.0.0 || ^8.0.0-rc.1
-      '@ahoo-wang/wow-client': ~10.0.0-beta.22
+      '@ahoo-wang/wow-client': ~10.0.0-beta.25
     peerDependenciesMeta:
       '@ahoo-wang/fetcher-decorator':
         optional: true
@@ -1472,12 +1472,12 @@ snapshots:
 
   '@ahoo-wang/fetcher@8.0.0': {}
 
-  '@ahoo-wang/wow-client@10.0.0-beta.22(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0)':
+  '@ahoo-wang/wow-client@10.0.0-beta.25(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0)':
     dependencies:
       '@ahoo-wang/fetcher': 8.0.0
       '@ahoo-wang/fetcher-eventstream': 8.0.0(@ahoo-wang/fetcher@8.0.0)
 
-  '@ahoo-wang/wow-generator@10.0.0-beta.22(@ahoo-wang/fetcher-decorator@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0)(@ahoo-wang/wow-client@10.0.0-beta.22(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0))':
+  '@ahoo-wang/wow-generator@10.0.0-beta.25(@ahoo-wang/fetcher-decorator@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0)(@ahoo-wang/wow-client@10.0.0-beta.25(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0))':
     dependencies:
       '@ahoo-wang/fetcher': 8.0.0
       commander: 14.0.3
@@ -1486,7 +1486,7 @@ snapshots:
     optionalDependencies:
       '@ahoo-wang/fetcher-decorator': 8.0.0(@ahoo-wang/fetcher@8.0.0)
       '@ahoo-wang/fetcher-eventstream': 8.0.0(@ahoo-wang/fetcher@8.0.0)
-      '@ahoo-wang/wow-client': 10.0.0-beta.22(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0)
+      '@ahoo-wang/wow-client': 10.0.0-beta.25(@ahoo-wang/fetcher-eventstream@8.0.0(@ahoo-wang/fetcher@8.0.0))(@ahoo-wang/fetcher@8.0.0)
 
   '@babel/helper-string-parser@7.29.15': {}
 
