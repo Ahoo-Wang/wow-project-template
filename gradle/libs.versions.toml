@@ -13,7 +13,7 @@ jakarta-validation = "3.1.1"
 # （Wow 的 wow-migrate Skill 以这份目录作为生态版本基线）。
 # 不再列 Simba：Wow 10 内置调度（聚合的定时命令 `DecideScope.schedule`、Saga 的 `@OnSchedule` 定时任务）。
 cosid = "5.1.0"
-cocache = "8.2.0"
+cocache = "8.2.1"
 coapi = "3.1.0"
 cosky = "8.0.0-rc.3"
 # test
